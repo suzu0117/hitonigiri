@@ -1,0 +1,131 @@
+.modal {
+    display: none;
+    align-items: center;
+    position: fixed;
+    overflow-y: auto;
+    top:0;
+    width: 100%;
+    height:100vh;
+    z-index: 100;
+    background-color: rgba(55, 55, 55, 0.5);
+}
+
+.modal-container {
+    position: fixed;
+    top:50%;
+    left:50%;
+    transform: translate(-50%,-50%);
+    background-color: #fff;
+    border-radius: 5px;
+    padding:20px 10px;
+    width: 600px;
+    height: fit-content;
+    margin:0 auto;
+    font-size: 16px;
+}
+
+.modal-close-button {
+    position: absolute;
+    top:8px;
+    right:10px;
+    padding:5px;
+}
+
+fieldset
+,.modal-form-item input
+,.modal-form-item select {
+    border: solid 1px #dcdcdc;
+    border-radius: 2px;
+}
+
+fieldset {
+    margin-top: 10px;
+    padding: 10px 20px;
+}
+legend {
+    font-weight: bold;
+}
+.modal-form-item  {
+    display: flex;
+    justify-content: space-between;
+    margin:10px 0;
+}
+
+.modal-form-item label {
+    width: 40%;
+}
+
+.modal-form-item input {
+    width: 60%;
+}
+
+.order-field {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.modal-form-item-small {
+    display: flex;
+    justify-content: space-between;
+    width: 50%;
+    padding:10px;
+}
+.modal-form-item-small label {
+    width: 75%;
+}
+.quantity {
+    text-align: right;
+    width: 25%;
+}
+.modal-form-item-small input {
+    border: solid 1px #dcdcdc;
+    border-radius: 2px;
+    width: 50%;
+}
+.submit-button {
+    background-color: #1B2E5E;
+    padding:10px;
+    margin-top:10px;
+    width: 100%;
+    text-align: center;
+    color: #fff;
+    border-radius: 2px;
+}
+
+@media screen and (max-width: 1024px) {
+    .modal-container {
+        overflow-y: auto;
+        height:95vh;
+        max-height:800px;
+        width: 95vw;
+    }
+    .modal-form-item  {
+    display: block;
+    }
+    .modal-form-item label {
+        display: block;
+    }
+    .modal-form-item input
+    ,.modal-form-item select {
+        width:100%;
+    }
+    .modal-form-item-small {
+        display: block;
+        width: 100%;
+        padding:10px;
+    }
+    .modal-form-item-small label {
+        display: block;
+        width: fit-content;
+        margin: 0 auto;
+    }
+    .quantity {
+        display: block;
+        width: 80px;
+        margin: 0 auto;
+    }
+    .modal-form-item-small input {
+        border: solid 1px #dcdcdc;
+        border-radius: 2px;
+    }
+}

@@ -1,0 +1,95 @@
+.campaign-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    max-width: 1024px;
+    margin:0 auto;
+}
+
+.campaign-img {
+    display: block;
+    width: 300px;
+    height:300px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.campaign-content {
+    width: fit-content;
+    height: fit-content;
+    padding: 10px;
+    background-color: #1B2E5E;
+}
+
+.campaign-massage {
+    padding: 40px;
+    background-color: #fff;
+}
+
+.campaign-massage p
+,.campaign-massage span {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.campaign-massage .text-1 {
+    font-size: 28px;
+}
+
+.campaign-massage .text-2
+,.campaign-massage .text-3
+,.campaign-massage .text-3 span
+,.campaign-massage .text-4 {
+    font-size: 32px;
+    margin:10px 0;
+    font-weight: bold;
+}
+.campaign-massage .text-2 {
+    background:linear-gradient(transparent 50%, #ff6 0);
+}
+.campaign-massage .text-3 span {
+    color:#B3000C;
+}
+
+.X-link {
+    display: block;
+    width: 150px;
+    margin: 50px auto;
+}
+
+.X-link img {
+    width: 100%;
+}
+
+@media screen and (max-width: 1024px) {
+    .campaign-container {
+        display: block;
+        width: 95vw;
+    }
+
+    .campaign-img {
+        display: none;
+    }
+    .campaign-content {
+        margin: 0 auto;
+        padding:5px;
+    }
+    .campaign-massage {
+        padding: 10px;
+    }
+    .campaign-massage .text-1 {
+        font-size: 16px;
+    }
+
+    .campaign-massage .text-2
+    ,.campaign-massage .text-3
+    ,.campaign-massage .text-3 span
+    ,.campaign-massage .text-4 {
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+    .X-link {
+        margin: 10px auto;
+    }
+}

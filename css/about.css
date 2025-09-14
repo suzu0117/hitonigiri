@@ -1,0 +1,76 @@
+.about {
+    position: relative;
+    padding:30px 0 150px;
+    background: url(../img/bgimg_ine.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: rgba(255, 255, 255, 0.5);
+    background-blend-mode: lighten;
+}
+
+.about-container {
+    width: fit-content;
+    max-width: 1024px;
+    margin: 0 auto;
+}
+
+.about-container h2 {
+    font-size: 54px;
+    text-align: center;
+}
+
+.about-massage {
+    margin-top:50px;
+    font-size: 20px;
+}
+
+.about-massage .text-2 {
+    margin-top:50px;
+}
+
+.about-img {
+    position: absolute;
+    display:block;
+    right: 15%;
+    bottom:-70px;
+    width: 300px;
+    border-radius: 50%;
+}
+
+@media screen and (max-width: 1024px) {
+    .about {
+        position: relative;
+        padding:0;
+        background: #fff;
+    }
+
+    .about-container {
+        width: 95vw;
+        max-width: 455px;
+    }
+
+    .about-container h2 {
+        background: url(../img/bgimg_ine.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-color: rgba(255, 255, 255, 0.5);
+        background-blend-mode: lighten;
+        font-size:40px;
+    }
+
+    .about-massage {
+        margin-top:20px;
+    }
+
+    .about-massage .text-2 {
+        margin-top:20px;
+    }
+
+    .about-massage br {
+        display: none;
+    }
+    .about-img {
+        position:static;
+        margin:10px auto;
+    }
+}

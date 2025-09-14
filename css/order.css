@@ -1,0 +1,27 @@
+.order-button {
+    display: block;
+    width: 90%;
+    max-width: 1024px;
+    margin:0 auto;
+}
+.order-button img {
+    width: 100%;
+}
+
+.sp-button-img {
+    display: none;
+}
+
+@media screen and (max-width: 1024px) {
+    .order-button {
+        width: 100%;
+        max-width: 455px;
+    }
+    .pc-button-img {
+        display: none;
+    }
+
+    .sp-button-img {
+        display:inline;
+    }
+}
